@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm CA Mohammad Nafeesh
 
-<!--
-**mohammadn2023-gif/mohammadn2023-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💼 About Me
+I work in tax and finance, focusing on:
+- Income Tax assessment & appeal drafting
+- GST notices and replies
+- Legal documentation and representation
 
-Here are some ideas to get you started:
+## 🤖 AI + Legal-Tech
+I actively use AI tools to:
+- Draft structured legal replies
+- Analyze notices and assessment orders
+- Automate tax documentation workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 📂 My Work
+- 📌 Income Tax Appeal Drafts
+- 📌 GST Reply Templates
+- 📌 Fraud & forensic analysis reports
+
+## 🎯 Goal
+To explore and contribute to open-source projects in:
+- Legal-Tech
+- Tax Automation
+- AI-assisted Documentation
+
+## ⚠️ Disclaimer
+All shared documents are anonymized and for educational purposes only.
 -->
